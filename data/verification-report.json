@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:00:59Z",
+ "generatedAt": "2026-12-07T19:06:52Z",
  "status": "warn",
  "mode": "structural checks plus 218 live link checks",
  "iucnTokenPresent": false,
@@ -476,12 +476,6 @@
   {
    "level": "warning",
    "check": "Link liveness",
-   "record": "source icmbio",
-   "message": "https://www.gov.br/icmbio/pt-br could not be reached from this runner (unreachable: [Errno 104] Connection reset by peer); not confirmed dead"
-  },
-  {
-   "level": "warning",
-   "check": "Link liveness",
    "record": "source epbc-act",
    "message": "https://www.dcceew.gov.au/environment/biodiversity/threatened could not be reached from this runner (TimeoutError: The read operation timed out); not confirmed dead"
   },
@@ -490,6 +484,12 @@
    "check": "Link liveness",
    "record": "organisation mauritian-wildlife",
    "message": "https://www.mauritian-wildlife.org could not be reached from this runner (unreachable: timed out); not confirmed dead"
+  },
+  {
+   "level": "warning",
+   "check": "Link liveness",
+   "record": "source amphibiaweb",
+   "message": "https://amphibiaweb.org could not be reached from this runner (unreachable: timed out); not confirmed dead"
   }
  ]
 }
