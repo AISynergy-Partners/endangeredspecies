@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T19:06:52Z",
- "status": "warn",
+ "generatedAt": "2026-12-15T01:26:01Z",
+ "status": "fail",
  "mode": "structural checks plus 218 live link checks",
  "iucnTokenPresent": false,
  "totals": {
@@ -8,8 +8,8 @@
   "organizations": 145,
   "sources": 69,
   "countries": 206,
-  "errors": 0,
-  "warnings": 69
+  "errors": 2,
+  "warnings": 65
  },
  "checks": [
   {
@@ -72,11 +72,23 @@
    "name": "Link liveness",
    "description": "Every organisation and source URL still answers",
    "checked": 218,
-   "warned": 4,
-   "failed": 0
+   "warned": 0,
+   "failed": 2
   }
  ],
  "issues": [
+  {
+   "level": "error",
+   "check": "Link liveness",
+   "record": "organisation wti",
+   "message": "https://www.wti.org.in is gone (HTTP 500) — the entry needs a new link"
+  },
+  {
+   "level": "error",
+   "check": "Link liveness",
+   "record": "organisation bnhs",
+   "message": "https://www.bnhs.org is gone (domain did not resolve on two attempts) — the entry needs a new link"
+  },
   {
    "level": "warning",
    "check": "Staleness",
@@ -466,30 +478,6 @@
    "check": "Coverage",
    "record": "LI, PS, SM, VA",
    "message": "4 countries have no species recorded and will render the empty state"
-  },
-  {
-   "level": "warning",
-   "check": "Link liveness",
-   "record": "organisation bnhs",
-   "message": "https://www.bnhs.org could not be reached from this runner (unreachable: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)); not confirmed dead"
-  },
-  {
-   "level": "warning",
-   "check": "Link liveness",
-   "record": "source epbc-act",
-   "message": "https://www.dcceew.gov.au/environment/biodiversity/threatened could not be reached from this runner (TimeoutError: The read operation timed out); not confirmed dead"
-  },
-  {
-   "level": "warning",
-   "check": "Link liveness",
-   "record": "organisation mauritian-wildlife",
-   "message": "https://www.mauritian-wildlife.org could not be reached from this runner (unreachable: timed out); not confirmed dead"
-  },
-  {
-   "level": "warning",
-   "check": "Link liveness",
-   "record": "source amphibiaweb",
-   "message": "https://amphibiaweb.org could not be reached from this runner (unreachable: timed out); not confirmed dead"
   }
  ]
 }
