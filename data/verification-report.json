@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T01:26:01Z",
+ "generatedAt": "2026-12-21T14:59:27Z",
  "status": "fail",
  "mode": "structural checks plus 218 live link checks",
  "iucnTokenPresent": false,
@@ -8,7 +8,7 @@
   "organizations": 145,
   "sources": 69,
   "countries": 206,
-  "errors": 2,
+  "errors": 1,
   "warnings": 65
  },
  "checks": [
@@ -73,21 +73,15 @@
    "description": "Every organisation and source URL still answers",
    "checked": 218,
    "warned": 0,
-   "failed": 2
+   "failed": 1
   }
  ],
  "issues": [
   {
    "level": "error",
    "check": "Link liveness",
-   "record": "organisation wti",
-   "message": "https://www.wti.org.in is gone (HTTP 500) — the entry needs a new link"
-  },
-  {
-   "level": "error",
-   "check": "Link liveness",
    "record": "organisation bnhs",
-   "message": "https://www.bnhs.org is gone (domain did not resolve on two attempts) — the entry needs a new link"
+   "message": "https://www.bnhs.org is gone (HTTP 503) — the entry needs a new link"
   },
   {
    "level": "warning",
